@@ -20,6 +20,12 @@ Bunlar bağımsız çalışmalardır; TÜBİTAK BİLGEM'in resmî modelleri değ
 Eğitim için ürettiğimiz 2569 konuşma da yayında:
 [Qwen4-Turkce-Sentetik](https://huggingface.co/datasets/salihyesil59/Qwen4-Turkce-Sentetik).
 
+## Uygulama
+
+Modelleri kurulumla uğraşmadan denemek için: [Bilge Kağan](https://github.com/salihyesil59/bilge-kagan-app), Windows
+10/11'de çalışan Türkçe masaüstü asistanı. Belgelerinizde ve web'de arar, kaynağını gösterir; donanımınıza uygun modeli
+kendisi seçip indirir. [Son sürümü indirin](https://github.com/salihyesil59/bilge-kagan-app/releases/latest).
+
 ## Kagan-Bilge-9B
 
 [BILGEM-AI/Bilge-9B-base](https://huggingface.co/BILGEM-AI/Bilge-9B-base) üzerinde LoRA ile eğitildi
